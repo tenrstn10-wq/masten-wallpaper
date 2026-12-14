@@ -7,7 +7,7 @@
 <meta name="description" content="MASTEN — toko wallpaper anime dark neon. Pack seragam & pack campur isi 5, harga maks Rp5.000, tersedia ukuran HP, tablet, desktop, dan banner. Checkout aman via Lynk.id.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     color-scheme:dark;
@@ -20,10 +20,12 @@
     --ink:#f7eef3;
     --muted:#b9a3b0;
     --line:rgba(216,179,106,.22);
+    --font-display:"Cinzel",serif;
+    --font-body:"Manrope",system-ui,sans-serif;
   }
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:hidden}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
   ::selection{background:var(--accent);color:#fff}
   #petals{position:fixed;inset:0;pointer-events:none;z-index:3}
   img{max-width:100%}
@@ -31,7 +33,7 @@
   .topbar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;justify-content:space-between;
     gap:14px;padding:calc(12px + env(safe-area-inset-top,0px)) 20px 12px;
     background:linear-gradient(180deg,rgba(7,4,8,.92),rgba(7,4,8,.55) 70%,transparent)}
-  .top-brand{font-family:"Cinzel",serif;font-weight:900;font-size:1.25rem;letter-spacing:.12em;color:var(--ink);text-decoration:none}
+  .top-brand{font-family:var(--font-display);font-weight:900;font-size:1.25rem;letter-spacing:.12em;color:var(--ink);text-decoration:none}
   .top-brand em{font-style:normal;color:var(--accent)}
   .top-nav{display:flex;gap:6px;align-items:center}
   .top-nav a{color:#ead9e2;text-decoration:none;font-weight:700;font-size:.85rem;padding:9px 12px;border-radius:2px}
@@ -51,14 +53,14 @@
   .hero-frame::before{top:-1px;left:-1px;border-width:2px 0 0 2px}
   .hero-frame::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
   .jp-side{position:absolute;top:50%;transform:translateY(-50%);z-index:2;writing-mode:vertical-rl;
-    font-family:"Shippori Mincho",serif;font-weight:800;letter-spacing:.55em;font-size:.82rem;
+    font-family:var(--font-display);font-weight:800;letter-spacing:.55em;font-size:.82rem;
     color:rgba(247,238,243,.75);text-shadow:0 0 18px var(--accent)}
   .jp-left{left:26px}.jp-right{right:26px}
   @media(max-width:640px){.jp-side{display:none}}
   .hero-body{position:relative;z-index:4;text-align:center;padding:0 22px calc(42px + env(safe-area-inset-bottom,0px))}
-  .hero-kicker{font-family:"Cinzel",serif;font-size:.72rem;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .hero-kicker{font-family:var(--font-display);font-size:.72rem;letter-spacing:.5em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
   .hero-kicker::before,.hero-kicker::after{content:"◆";font-size:.5rem;vertical-align:2px;margin:0 14px;color:var(--accent)}
-  h1.brand{font-family:"Cinzel",serif;font-weight:900;line-height:.95;font-size:clamp(3.4rem,15vw,7.5rem);letter-spacing:.04em;
+  h1.brand{font-family:var(--font-display);font-weight:900;line-height:.95;font-size:clamp(3.4rem,15vw,7.5rem);letter-spacing:.04em;
     background:linear-gradient(180deg,#fff 8%,#ffd7e8 34%,var(--accent) 72%,#8f0f42 100%);
     -webkit-background-clip:text;background-clip:text;color:transparent;
     filter:drop-shadow(0 0 26px var(--accent-soft)) drop-shadow(0 6px 22px rgba(0,0,0,.7))}
@@ -67,10 +69,10 @@
   .hero-price{display:inline-flex;gap:10px;align-items:baseline;flex-wrap:wrap;justify-content:center;margin-top:20px;padding:10px 22px;
     border:1px solid var(--gold-dim);background:rgba(7,4,8,.55);backdrop-filter:blur(6px);border-radius:2px}
   .hero-price small{color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:.7rem;font-weight:700}
-  .hero-price b{font-family:"Cinzel",serif;font-size:1.5rem;color:var(--gold)}
+  .hero-price b{font-family:var(--font-body);font-weight:800;font-variant-numeric:tabular-nums;font-size:1.5rem;color:var(--gold)}
   .hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:13px 28px;
-    font-family:"Cinzel",serif;font-weight:700;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;
+    font-family:var(--font-body);font-weight:800;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;
     text-decoration:none;border-radius:2px;cursor:pointer;border:1px solid transparent;
     transition:transform .18s ease,filter .18s ease}
   .btn:active{transform:scale(.97)}
@@ -92,9 +94,9 @@
   main{position:relative;z-index:4;max-width:1120px;margin:0 auto;padding:0 20px}
   section{padding:64px 0 8px}
   .sec-head{text-align:center;margin-bottom:30px}
-  .sec-jp{font-family:"Shippori Mincho",serif;font-weight:800;color:var(--accent);letter-spacing:.6em;
+  .sec-jp{font-family:var(--font-display);font-weight:800;color:var(--accent);letter-spacing:.6em;
     font-size:.85rem;text-shadow:0 0 16px var(--accent-soft)}
-  .sec-title{font-family:"Cinzel",serif;font-weight:700;font-size:clamp(1.7rem,6vw,2.6rem);
+  .sec-title{font-family:var(--font-display);font-weight:700;font-size:clamp(1.7rem,6vw,2.6rem);
     letter-spacing:.14em;text-transform:uppercase;margin-top:10px}
   .sec-sub{color:var(--muted);max-width:56ch;margin:14px auto 0;line-height:1.65;font-size:.95rem}
   .sec-rule{display:flex;align-items:center;gap:14px;max-width:340px;margin:18px auto 0}
@@ -123,7 +125,7 @@
   .card-imgwrap::after{content:"";position:absolute;inset:0;pointer-events:none;
     background:linear-gradient(180deg,rgba(7,4,8,.25),transparent 30%,transparent 58%,rgba(7,4,8,.85))}
   .badge{position:absolute;top:10px;left:10px;z-index:2;padding:5px 11px;border-radius:2px;
-    font-family:"Cinzel",serif;font-size:.64rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fff;
+    font-family:var(--font-body);font-size:.64rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#fff;
     background:linear-gradient(135deg,var(--accent),#a30f4c);box-shadow:0 6px 18px -6px var(--accent)}
   .badge.gold{background:linear-gradient(135deg,#e8c987,#a87f35);color:#1c1206;box-shadow:0 6px 18px -6px var(--gold)}
   .badge.dark{background:rgba(7,4,8,.72);border:1px solid var(--gold-dim);color:var(--gold);box-shadow:none}
@@ -131,11 +133,11 @@
     font-size:.62rem;font-weight:900;letter-spacing:.22em;text-transform:uppercase;color:rgba(247,238,243,.85);
     background:rgba(7,4,8,.55);border:1px solid rgba(247,238,243,.2)}
   .card-meta{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px}
-  .card-name{font-family:"Cinzel",serif;font-weight:700;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.25}
+  .card-name{font-family:var(--font-display);font-weight:700;font-size:1rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.25}
   .card-sub{color:#d8c3d0;font-size:.78rem;margin-top:3px;letter-spacing:.04em;line-height:1.5}
   .card-body{padding:13px 6px 6px;display:flex;flex-direction:column;gap:11px;flex:1}
   .price-row{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
-  .price{font-family:"Cinzel",serif;font-weight:900;font-size:1.35rem;color:var(--gold)}
+  .price{font-family:var(--font-body);font-weight:800;font-variant-numeric:tabular-nums;font-size:1.35rem;color:var(--gold)}
   .price-was{color:var(--muted);text-decoration:line-through;font-size:.85rem}
   .price-per{color:var(--muted);font-size:.78rem;width:100%;line-height:1.55}
   .price-per b{color:#ead9e2}
@@ -148,13 +150,13 @@
   .dots i.on{background:var(--accent);box-shadow:0 0 8px var(--accent)}
   .card-actions{display:flex;gap:8px;margin-top:auto}
   .btn-buy{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:47px;padding:11px 8px;
-    cursor:pointer;text-decoration:none;font-family:"Cinzel",serif;font-weight:700;font-size:.74rem;letter-spacing:.2em;
+    cursor:pointer;text-decoration:none;font-family:var(--font-body);font-weight:800;font-size:.74rem;letter-spacing:.2em;
     text-transform:uppercase;color:#fff;background:linear-gradient(135deg,var(--accent),#a30f4c);border:none;border-radius:2px;
     box-shadow:0 8px 24px -10px var(--accent);transition:filter .18s ease,transform .18s ease}
   .btn-buy:hover{filter:brightness(1.15)}
   .btn-buy:active{transform:scale(.98)}
   .btn-detail{display:inline-flex;align-items:center;justify-content:center;min-height:47px;padding:11px 14px;cursor:pointer;
-    font-family:"Cinzel",serif;font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;
+    font-family:var(--font-body);font-weight:800;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;
     color:var(--gold);background:transparent;border:1px solid var(--gold-dim);border-radius:2px;transition:background .18s ease}
   .btn-detail:hover{background:rgba(216,179,106,.1)}
 
@@ -175,7 +177,7 @@
   .sf-tablet{width:104px;aspect-ratio:3/4}
   .sf-desktop{width:100%;max-width:180px;aspect-ratio:16/9}
   .sf-banner{width:100%;max-width:180px;aspect-ratio:1280/480}
-  .size-card h3{font-family:"Cinzel",serif;letter-spacing:.1em;text-transform:uppercase;font-size:.92rem}
+  .size-card h3{font-family:var(--font-display);letter-spacing:.1em;text-transform:uppercase;font-size:.92rem}
   .size-card p{color:var(--muted);font-size:.82rem;line-height:1.6;margin-top:6px}
   .size-card p b{color:var(--gold)}
 
@@ -183,9 +185,9 @@
   @media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr);gap:20px}}
   .step{border:1px solid var(--line);background:var(--panel);padding:28px 24px;position:relative;text-align:center}
   .step::before{content:"";position:absolute;inset:6px;border:1px solid rgba(216,179,106,.12);pointer-events:none}
-  .step-num{font-family:"Cinzel",serif;font-weight:900;font-size:2.2rem;color:transparent;
+  .step-num{font-family:var(--font-display);font-weight:900;font-size:2.2rem;color:transparent;
     -webkit-text-stroke:1.5px var(--gold);line-height:1}
-  .step h3{font-family:"Cinzel",serif;letter-spacing:.12em;text-transform:uppercase;font-size:1rem;margin:14px 0 9px}
+  .step h3{font-family:var(--font-display);letter-spacing:.12em;text-transform:uppercase;font-size:1rem;margin:14px 0 9px}
   .step p{color:var(--muted);line-height:1.65;font-size:.92rem}
   .step p b{color:#ead9e2}
 
@@ -193,14 +195,14 @@
   @media(min-width:760px){.why{grid-template-columns:repeat(3,1fr);gap:20px}}
   .why-card{border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,46,126,.05),transparent 45%),var(--panel);padding:26px 24px}
   .why-card .stars{color:var(--gold);letter-spacing:.3em;font-size:.9rem}
-  .why-card h3{font-family:"Cinzel",serif;letter-spacing:.1em;text-transform:uppercase;font-size:1rem;margin:13px 0 9px}
+  .why-card h3{font-family:var(--font-display);letter-spacing:.1em;text-transform:uppercase;font-size:1rem;margin:13px 0 9px}
   .why-card p{color:var(--muted);line-height:1.7;font-size:.93rem}
 
   .testi{max-width:760px;margin:0 auto;text-align:center;border:1px solid var(--line);position:relative;
     background:linear-gradient(180deg,rgba(255,46,126,.06),transparent 50%),var(--panel);padding:40px 28px}
   .testi::before{content:"";position:absolute;inset:6px;border:1px solid rgba(216,179,106,.12);pointer-events:none}
   .testi-stars{color:var(--gold);letter-spacing:.45em;font-size:1.05rem}
-  .testi-quote{font-family:"Cinzel",serif;font-weight:700;font-size:clamp(1.15rem,4.5vw,1.5rem);
+  .testi-quote{font-family:var(--font-display);font-weight:700;font-size:clamp(1.15rem,4.5vw,1.5rem);
     line-height:1.5;letter-spacing:.03em;margin-top:18px}
   .testi-note{color:var(--muted);line-height:1.7;font-size:.93rem;margin:16px auto 0;max-width:48ch;position:relative}
   .testi-note a{color:var(--gold);font-weight:700;text-decoration:none}
@@ -219,16 +221,16 @@
 
   .cta-banner{margin-top:64px;border:1px solid var(--gold-dim);position:relative;overflow:hidden;text-align:center;
     padding:52px 24px;background:radial-gradient(80% 160% at 50% 0%,rgba(255,46,126,.22),transparent 60%),var(--panel)}
-  .cta-banner h2{font-family:"Cinzel",serif;font-weight:900;font-size:clamp(1.6rem,6vw,2.5rem);letter-spacing:.1em;text-transform:uppercase}
+  .cta-banner h2{font-family:var(--font-display);font-weight:900;font-size:clamp(1.6rem,6vw,2.5rem);letter-spacing:.1em;text-transform:uppercase}
   .cta-banner h2 em{font-style:normal;color:var(--accent)}
   .cta-banner p{color:var(--muted);margin:14px auto 26px;max-width:46ch;line-height:1.65}
 
   footer{text-align:center;padding:70px 22px calc(52px + env(safe-area-inset-bottom,0px));position:relative;z-index:4}
-  .foot-brand{font-family:"Cinzel",serif;font-weight:900;font-size:1.6rem;letter-spacing:.12em}
+  .foot-brand{font-family:var(--font-display);font-weight:900;font-size:1.6rem;letter-spacing:.12em}
   .foot-brand em{font-style:normal;color:var(--accent)}
   footer p{color:var(--muted);margin-top:10px;font-size:.9rem;line-height:1.7}
   footer a{color:var(--gold);text-decoration:none;font-weight:700}
-  .foot-jp{font-family:"Shippori Mincho",serif;letter-spacing:.5em;color:rgba(185,163,176,.6);font-size:.75rem;margin-top:26px}
+  .foot-jp{font-family:var(--font-display);letter-spacing:.5em;color:rgba(185,163,176,.6);font-size:.75rem;margin-top:26px}
 
   .modal{position:fixed;inset:0;z-index:50;display:none;align-items:flex-end;justify-content:center;
     background:rgba(4,2,5,.92);backdrop-filter:blur(10px)}
@@ -249,8 +251,8 @@
   .modal-thumbs button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 14px -2px var(--accent)}
   .modal-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
   .modal-info{padding:28px 26px calc(28px + env(safe-area-inset-bottom,0px))}
-  .modal-kicker{font-family:"Cinzel",serif;font-size:.68rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--accent)}
-  .modal-name{font-family:"Cinzel",serif;font-weight:900;font-size:clamp(1.6rem,6vw,2.2rem);letter-spacing:.06em;
+  .modal-kicker{font-family:var(--font-display);font-size:.68rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--accent)}
+  .modal-name{font-family:var(--font-display);font-weight:900;font-size:clamp(1.6rem,6vw,2.2rem);letter-spacing:.06em;
     text-transform:uppercase;margin-top:9px;line-height:1.15}
   .modal-desc{color:var(--muted);line-height:1.75;margin-top:14px;font-size:.95rem}
   .modal-price{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin-top:22px;
@@ -258,7 +260,7 @@
   .modal-price .price{font-size:2rem}
   .modal-price .price-per{width:auto}
   .size-picker{margin-top:22px}
-  .size-picker h4{font-family:"Cinzel",serif;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+  .size-picker h4{font-family:var(--font-display);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
   .size-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
   .size-chip{min-height:46px;padding:8px 14px;cursor:pointer;background:transparent;color:var(--muted);
     border:1px solid rgba(247,238,243,.2);border-radius:2px;font-family:inherit;font-weight:700;font-size:.82rem;line-height:1.35;text-align:left}
