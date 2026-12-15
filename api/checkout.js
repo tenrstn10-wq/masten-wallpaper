@@ -1,7 +1,7 @@
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ error: 'method' });
   const { block_id, buyer, payment_method } = req.body || {};
-  const allowed = ['k0x2l5zwg2r7','gko2945on0l6','kyxoplwqgv8l'];
+  const allowed = ['k0x2l5zwg2r7','kyxoplwqgv8l'];
   if (!allowed.includes(block_id) || !buyer?.email) return res.status(400).json({ error: 'invalid' });
   const r = await fetch('https://api.lynk.id/v1/checkouts', {
     method: 'POST',
